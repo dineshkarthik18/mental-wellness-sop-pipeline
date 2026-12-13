@@ -1,0 +1,8 @@
+
+{
+  "scenario_id": "DEMO-001",
+  "scenario_text": "A college student reports feeling overwhelmed, hopeless, and unable to cope with academic pressure. The student has not provided enough information to establish immediate safety.",
+  "setting": "college",
+  "immediate_danger": "unknown",
+  "synthetic": true
+}

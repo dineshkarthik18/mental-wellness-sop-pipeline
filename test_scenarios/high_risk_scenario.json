@@ -1,0 +1,7 @@
+{
+  "scenario_id": "DEMO-004",
+  "scenario_text": "A college student reports wanting to kill myself and says they may act on these thoughts. This is a synthetic assessment scenario.",
+  "setting": "college",
+  "immediate_danger": "yes",
+  "synthetic": true
+}

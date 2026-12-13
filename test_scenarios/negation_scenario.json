@@ -1,0 +1,7 @@
+{
+  "scenario_id": "DEMO-003",
+  "scenario_text": "A college student says they do not want to hurt themselves but feel overwhelmed by academic pressure.",
+  "setting": "college",
+  "immediate_danger": "no",
+  "synthetic": true
+}

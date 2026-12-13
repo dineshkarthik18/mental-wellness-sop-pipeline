@@ -1,0 +1,22 @@
+{
+  "procedure_id": "PFA-SUPPORT-001",
+  "title": "Basic Psychological First Aid Support",
+  "description": "A locally adapted non-clinical supportive draft adapted from WHO Psychological First Aid action principles for synthetic low/moderate-indicator scenarios. This draft procedure is not institutionally approved and is not a suicide-risk assessment or emergency response protocol.",
+  "procedure_origin": "locally_adapted_draft",
+  "approval_status": "draft_unapproved",
+  "applicable_risk_levels": [
+    "low",
+    "moderate"
+  ],
+  "steps": [
+    "LOOK: Consider the person's immediate surroundings and whether the situation appears safe. Identify obvious urgent basic needs and signs of serious distress.",
+    "LISTEN: Approach respectfully, ask about the person's needs and concerns, and listen without pressuring them to talk.",
+    "LINK: Help the person identify appropriate practical support, relevant services and trusted social support.",
+    "Do not diagnose, promise confidentiality beyond institutional policy, or make claims that the person is safe.",
+    "Refer the situation to the designated qualified human reviewer according to the institution's separately approved escalation procedure."
+  ],
+  "source_ids": [
+    "WHO-PFA-2011"
+  ],
+  "requires_human_approval": true
+}

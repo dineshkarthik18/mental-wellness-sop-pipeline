@@ -1,0 +1,53 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+secrets.*
+credentials/
+credentials.*
+*.secret
+*.secrets
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python caches and virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE and OS temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Generated runtime artifacts and backups
+.github/modernize/.runtime/
+outputs/
+logs/
+transcripts/
+backups/
+*.bak
+*.backup
+*.tmp
+*.log
+
+# Private assessment evidence and raw AI session exports
+AI_CONVERSATION_EVIDENCE.md
+ai_interaction_log/
+ai_interaction_log*.zip

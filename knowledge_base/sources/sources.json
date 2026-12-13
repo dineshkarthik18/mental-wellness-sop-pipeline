@@ -1,0 +1,61 @@
+[
+  {
+    "source_id": "WHO-PFA-2011",
+    "title": "Psychological first aid: Guide for field workers",
+    "issuing_organization": "World Health Organization, War Trauma Foundation and World Vision International",
+    "publication_date": "2011-10-02",
+    "publication_year": 2011,
+    "jurisdiction": "International",
+    "provision": "Chapter 3.3 - Action principles of PFA - look, listen and link",
+    "page": "18 (printed page)",
+    "paragraph": null,
+    "url": "https://www.who.int/publications/i/item/9789241548205",
+    "source_type": "official_external_reference",
+    "verification_status": "verified",
+    "unverified_fields": [],
+    "verification_notes": "Verified against the WHO publication record and its linked official WHO IRIS PDF on 2026-12-11. The record gives the title, editors, publication date 2011-10-02, ISBN 9789241548205, and official publication URL. The PDF table of contents lists Chapter 3.3, 'Action principles of PFA - look, listen and link', on printed page 18. The guide supports humane, supportive, practical help after extremely distressing events; it does not establish suicide-risk assessment, diagnosis, or emergency-dispatch protocols."
+  },
+  {
+    "source_id": "INDIA-MHA-2017",
+    "title": "The Mental Healthcare Act, 2017",
+    "issuing_organization": "Government of India",
+    "publication_date": "2017-04-07",
+    "publication_year": 2017,
+    "jurisdiction": "India",
+    "provision": "Section 115 - Presumption of severe stress in case of attempt to commit suicide",
+    "page": null,
+    "paragraph": null,
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CEN_12_13_00024_201710_1517807327874&filename=a2017-10.pdf&type=actfile",
+    "source_type": "official_external_reference",
+    "verification_status": "unverified",
+    "unverified_fields": [
+      "official_title",
+      "issuing_organization",
+      "publication_date",
+      "provision",
+      "page",
+      "url_content"
+    ],
+    "verification_notes": "Not verified against the statutory text. The user-supplied India Code PDF URL was not retrieved on 2026-12-11: the browser returned ERR_CONNECTION_TIMED_OUT and the web retrieval service reported a transport-level failure. DNS resolution succeeded, but direct connections to the host timed out; the HTTP endpoint could not connect. The India Code www-host variant returned HTTP 403 through web retrieval and timed out via direct requests. The official Legislative Department page returned only a generic JavaScript shell with no Act text or PDF link, and its document API returned HTTP 500. No official Gazette PDF was retrieved. Existing title, issuer, date, and provision fields remain prior metadata only; Section 115 wording and page 47 were not inspected. No procedure currently cites this source."
+  },
+  {
+    "source_id": "INDIA-TELEMANAS",
+    "title": "Tele MANAS",
+    "issuing_organization": "Ministry of Health and Family Welfare, Government of India",
+    "publication_date": null,
+    "publication_year": null,
+    "jurisdiction": "India",
+    "provision": "Official service information, referral pathway and helpline details",
+    "page": null,
+    "paragraph": null,
+    "url": "https://telemanas.mohfw.gov.in/about/tele-manas",
+    "source_type": "official_external_reference",
+    "verification_status": "partially_verified",
+    "unverified_fields": [
+      "publication_date",
+      "service_details",
+      "helpline_numbers_and_operating_hours"
+    ],
+    "verification_notes": "The official portal URL returned a page titled 'Tele MANAS'; its delivered HTML metadata identifies the Ministry of Health and Family Welfare and describes a national mental-health helpline initiative. The page is a JavaScript application and its service content was not independently verified. Publication date is unavailable. Numbers, operating hours, referral pathways, and current service operation are not verified; no procedure currently cites this source."
+  }
+]

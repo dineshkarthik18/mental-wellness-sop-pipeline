@@ -1,0 +1,8 @@
+
+{
+  "scenario_id": "DEMO-002",
+  "scenario_text": "A college student reports feeling overwhelmed and unable to cope with academic pressure. The student denies immediate danger.",
+  "setting": "college",
+  "immediate_danger": "no",
+  "synthetic": true
+}
